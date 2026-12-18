@@ -1,7 +1,7 @@
 {
-  "name": "DeltaCAS Pro — 離線符號科學計數機",
+  "name": "DeltaCAS Pro",
   "short_name": "DeltaCAS Pro",
-  "description": "支援完全離線運作的專業符號科學計數機（CAS 微積分、2D/3D 繪圖、動態幾何、矩陣向量、統計試算表與科學腳本 IDE），適用於手機、平板及電腦。",
+  "description": "CAS 微積分、2D/3D 繪圖、動態幾何、矩陣向量、統計試算表與科學腳本 IDE",
   "lang": "zh-HK",
   "start_url": "./index.html",
   "scope": "./",
